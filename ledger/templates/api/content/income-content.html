@@ -1,5 +1,10 @@
 {% load humanize %}
 <div class="row">
+    <div class="col">
+        {{ filter_form }}
+    </div>
+</div>
+<div class="row">
     <div class="col-md-4">
         <h4>Income</h4>
         ${{ total_income|intcomma }}
